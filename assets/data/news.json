@@ -1,26 +1,26 @@
 {
   "status": "ok",
-  "lastUpdated": "2026-12-01T00:16:27.019Z",
+  "lastUpdated": "2026-12-02T00:14:22.418Z",
   "items": [
     {
-      "title": "The Roadmap to Becoming a Data Scientist in 2026 (The Role Has Changed)",
-      "link": "https://www.kdnuggets.com/the-roadmap-to-becoming-a-data-scientist-in-2026-the-role-has-changed",
-      "pubDate": "Mon, 30 Nov 2026 15:00:00 +0000",
+      "title": "Frameworks That Will Define Agentic AI Development in 2027",
+      "link": "https://www.kdnuggets.com/frameworks-that-will-define-agentic-ai-development-in-2027",
+      "pubDate": "Tue, 01 Dec 2026 15:00:00 +0000",
       "author": "Vinod Chugani",
       "source": "KDnuggets",
-      "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-chugani-roadmap-becoming-data-scientist-2026-feature.png",
-      "description": "Data scientist is still one of tech’s most sought-after roles, but the job description of 2026 looks very different from what it did even two years ago. Here’s how to build toward it.",
-      "content": "Data scientist is still one of tech’s most sought-after roles, but the job description of 2026 looks very different from what it did even two years ago. Here’s how to build toward it."
+      "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-chugani-frameworks-define-agentic-ai-development-2027-feature.png",
+      "description": "From LangGraph to MCP, the tools and protocols separating production-grade agent systems from expensive experiments.",
+      "content": "From LangGraph to MCP, the tools and protocols separating production-grade agent systems from expensive experiments."
     },
     {
-      "title": "5 Useful Python Scripts for Building Your First AI Agent",
-      "link": "https://www.kdnuggets.com/5-useful-python-scripts-for-building-your-first-ai-agent",
-      "pubDate": "Mon, 30 Nov 2026 13:00:00 +0000",
-      "author": "Bala Priya C",
+      "title": "The Only Free Course You Need To Become a Professional Data Engineer",
+      "link": "https://www.kdnuggets.com/the-only-free-course-you-need-to-become-a-professional-data-engineer",
+      "pubDate": "Tue, 01 Dec 2026 13:00:48 +0000",
+      "author": "Abid Ali Awan",
       "source": "KDnuggets",
-      "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-bala-useful-python-scripts-ai-agents.png",
-      "description": "Learn to build your first AI agent with 5 practical Python scripts covering tool use, planning, memory, error recovery, and safety.",
-      "content": "Learn to build your first AI agent with 5 practical Python scripts covering tool use, planning, memory, error recovery, and safety."
+      "image": "https://www.kdnuggets.com/wp-content/uploads/awan_free_course_need_become_professional_data_engineer_2-1.png",
+      "description": "Data Engineering ZoomCamp offers free access to reading materials, video tutorials, assignments, homeworks, projects, and workshops.",
+      "content": "Data Engineering ZoomCamp offers free access to reading materials, video tutorials, assignments, homeworks, projects, and workshops."
     },
     {
       "title": "From Marginal Tail Risk to Forward Regime Signals: Modeling BTC-ETH Co-Crash Dynamics with Torch",
