@@ -1,7 +1,17 @@
 {
   "status": "ok",
-  "lastUpdated": "2026-12-02T00:14:22.418Z",
+  "lastUpdated": "2026-12-03T00:16:37.581Z",
   "items": [
+    {
+      "title": "10 GitHub Repositories to Master SQL for Data Science",
+      "link": "https://www.kdnuggets.com/10-github-repositories-to-master-sql-for-data-science",
+      "pubDate": "Wed, 02 Dec 2026 13:00:00 +0000",
+      "author": "Shittu Olumide",
+      "source": "KDnuggets",
+      "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-10-github-repositories-to-master-sql-for-data-science-feature.webp",
+      "description": "Ten free GitHub repositories, arranged as a learning path, that take you from SQL interview practice and realistic sample data to window functions, query performance tuning, and production analytics with dbt.",
+      "content": "Ten free GitHub repositories, arranged as a learning path, that take you from SQL interview practice and realistic sample data to window functions, query performance tuning, and production analytics with dbt."
+    },
     {
       "title": "Frameworks That Will Define Agentic AI Development in 2027",
       "link": "https://www.kdnuggets.com/frameworks-that-will-define-agentic-ai-development-in-2027",
@@ -11,16 +21,6 @@
       "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-chugani-frameworks-define-agentic-ai-development-2027-feature.png",
       "description": "From LangGraph to MCP, the tools and protocols separating production-grade agent systems from expensive experiments.",
       "content": "From LangGraph to MCP, the tools and protocols separating production-grade agent systems from expensive experiments."
-    },
-    {
-      "title": "The Only Free Course You Need To Become a Professional Data Engineer",
-      "link": "https://www.kdnuggets.com/the-only-free-course-you-need-to-become-a-professional-data-engineer",
-      "pubDate": "Tue, 01 Dec 2026 13:00:48 +0000",
-      "author": "Abid Ali Awan",
-      "source": "KDnuggets",
-      "image": "https://www.kdnuggets.com/wp-content/uploads/awan_free_course_need_become_professional_data_engineer_2-1.png",
-      "description": "Data Engineering ZoomCamp offers free access to reading materials, video tutorials, assignments, homeworks, projects, and workshops.",
-      "content": "Data Engineering ZoomCamp offers free access to reading materials, video tutorials, assignments, homeworks, projects, and workshops."
     },
     {
       "title": "From Marginal Tail Risk to Forward Regime Signals: Modeling BTC-ETH Co-Crash Dynamics with Torch",
