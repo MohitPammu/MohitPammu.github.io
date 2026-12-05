@@ -1,26 +1,26 @@
 {
   "status": "ok",
-  "lastUpdated": "2026-12-04T00:15:32.819Z",
+  "lastUpdated": "2026-12-05T00:11:52.023Z",
   "items": [
     {
-      "title": "10 GitHub Repositories to Master SQL for Data Science",
-      "link": "https://www.kdnuggets.com/10-github-repositories-to-master-sql-for-data-science",
-      "pubDate": "Wed, 02 Dec 2026 13:00:00 +0000",
-      "author": "Shittu Olumide",
+      "title": "Forget LLMs: Next-Concept Modeling Could Change AI Forever",
+      "link": "https://www.kdnuggets.com/forget-llms-next-concept-modeling-could-change-ai-forever",
+      "pubDate": "Fri, 04 Dec 2026 15:00:00 +0000",
+      "author": "Abid Ali Awan",
       "source": "KDnuggets",
-      "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-10-github-repositories-to-master-sql-for-data-science-feature.webp",
-      "description": "Ten free GitHub repositories, arranged as a learning path, that take you from SQL interview practice and realistic sample data to window functions, query performance tuning, and production analytics with dbt.",
-      "content": "Ten free GitHub repositories, arranged as a learning path, that take you from SQL interview practice and realistic sample data to window functions, query performance tuning, and production analytics with dbt."
+      "image": "https://www.kdnuggets.com/wp-content/uploads/awan_forget_llms_nextconcept_modeling_could_change_ai_forever_3.png",
+      "description": "Could Next-Concept Modeling (NCM) change the future of AI? Explore how coarse-to-fine text generation challenges traditional LLMs and diffusion models, promising faster inference, lower costs, and more efficient AI.",
+      "content": "Could Next-Concept Modeling (NCM) change the future of AI? Explore how coarse-to-fine text generation challenges traditional LLMs and diffusion models, promising faster inference, lower costs, and more efficient AI."
     },
     {
-      "title": "Frameworks That Will Define Agentic AI Development in 2027",
-      "link": "https://www.kdnuggets.com/frameworks-that-will-define-agentic-ai-development-in-2027",
-      "pubDate": "Tue, 01 Dec 2026 15:00:00 +0000",
-      "author": "Vinod Chugani",
+      "title": "5 Useful Python Scripts to Automate Your Local LLM Workflows with Ollama",
+      "link": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-local-llm-workflows",
+      "pubDate": "Fri, 04 Dec 2026 13:00:00 +0000",
+      "author": "Nahla Davies",
       "source": "KDnuggets",
-      "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-chugani-frameworks-define-agentic-ai-development-2027-feature.png",
-      "description": "From LangGraph to MCP, the tools and protocols separating production-grade agent systems from expensive experiments.",
-      "content": "From LangGraph to MCP, the tools and protocols separating production-grade agent systems from expensive experiments."
+      "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-5-useful-python-scripts-to-automate-your-local-llm-workflows-feature.webp",
+      "description": "Five small, dependency-free Python scripts for a local Ollama setup that pack notes, resume prompt batches, validate extracted records, search notes, and smoke-test model changes, each leaving a file you can inspect.",
+      "content": "Five small, dependency-free Python scripts for a local Ollama setup that pack notes, resume prompt batches, validate extracted records, search notes, and smoke-test model changes, each leaving a file you can inspect."
     },
     {
       "title": "From Newcomer to Steward: Julia Silge on Building and Maintaining R Packages",
