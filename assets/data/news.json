@@ -1,7 +1,17 @@
 {
   "status": "ok",
-  "lastUpdated": "2026-12-10T00:13:36.229Z",
+  "lastUpdated": "2026-12-11T00:14:23.136Z",
   "items": [
+    {
+      "title": "7 Real-Time AI Models for Natural Voice Conversations",
+      "link": "https://www.kdnuggets.com/7-real-time-ai-models-for-natural-voice-conversations",
+      "pubDate": "Thu, 10 Dec 2026 13:00:00 +0000",
+      "author": "Abid Ali Awan",
+      "source": "KDnuggets",
+      "image": "https://www.kdnuggets.com/wp-content/uploads/awan_7_realtime_ai_models_natural_voice_conversations_1.png",
+      "description": "Which speech-to-speech AI models offer the most natural conversations? We compare seven leading models on response speed, interruptions, task completion, and cost.",
+      "content": "Which speech-to-speech AI models offer the most natural conversations? We compare seven leading models on response speed, interruptions, task completion, and cost."
+    },
     {
       "title": "5 Science Projects You Can Run with AI Agents",
       "link": "https://www.kdnuggets.com/5-science-projects-you-can-run-with-ai-agents",
@@ -11,16 +21,6 @@
       "image": "https://www.kdnuggets.com/wp-content/uploads/KDN-Shittu-5-Science-Projects-You-Can-Run-with-AI-Agents-scaled.png",
       "description": "Run five weekend projects with Claude Code and open data: hunt for transiting planets in TESS light curves, screen solar cell materials, find the first gravitational wave, measure aftershocks and check your city's warming trend.",
       "content": "Run five weekend projects with Claude Code and open data: hunt for transiting planets in TESS light curves, screen solar cell materials, find the first gravitational wave, measure aftershocks and check your city's warming trend."
-    },
-    {
-      "title": "Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial",
-      "link": "https://www.kdnuggets.com/getting-started-with-the-gemini-4-carbon-api-a-practical-python-tutorial",
-      "pubDate": "Tue, 08 Dec 2026 15:00:50 +0000",
-      "author": "Abid Ali Awan",
-      "source": "KDnuggets",
-      "image": "https://www.kdnuggets.com/wp-content/uploads/awan_getting_started_gemini_4_carbon_api_practical_python_tutorial_1.png",
-      "description": "Learn how to use the Gemini 4 Carbon API with Python, including thinking levels, Google Search, code execution, structured outputs, PDF analysis, and background tasks.",
-      "content": "Learn how to use the Gemini 4 Carbon API with Python, including thinking levels, Google Search, code execution, structured outputs, PDF analysis, and background tasks."
     },
     {
       "title": "Algorithmic Bias and Fairness",
