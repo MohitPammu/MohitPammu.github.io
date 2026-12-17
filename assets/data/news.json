@@ -1,26 +1,26 @@
 {
   "status": "ok",
-  "lastUpdated": "2026-12-16T00:12:48.064Z",
+  "lastUpdated": "2026-12-17T00:10:27.575Z",
   "items": [
     {
-      "title": "Beyond None: Using Sentinel Values in Python the Right Way",
-      "link": "https://www.kdnuggets.com/beyond-none-using-sentinel-values-in-python-the-right-way",
-      "pubDate": "Tue, 15 Dec 2026 15:00:00 +0000",
-      "author": "Iván Palomares Carrascosa",
+      "title": "Why Human-in-the-Loop Is Still Essential for Training Robust Behavioral Models",
+      "link": "https://www.kdnuggets.com/why-human-in-the-loop-is-still-essential-for-training-robust-behavioral-models",
+      "pubDate": "Wed, 16 Dec 2026 15:00:00 +0000",
+      "author": "Cooper Adwin",
       "source": "KDnuggets",
-      "image": "https://www.kdnuggets.com/wp-content/uploads/kd-photo-1-beyond-none-sentinel-values-1200x600-1.png",
-      "description": "three distinct sentinel patterns to cope with empty values' ambiguity, through easy-to-follow examples.",
-      "content": "three distinct sentinel patterns to cope with empty values' ambiguity, through easy-to-follow examples."
+      "image": "https://www.kdnuggets.com/wp-content/uploads/kd-why-human-in-the-loop-is-still-essential-for-training-robust-behavioral-models-photo-feature.png",
+      "description": "Synthetic panels speed up behavioral research but produce overconfident, sterile data. Learn why human-in-the-loop review still matters and how to build a workflow that routes uncertain outputs to people.",
+      "content": "Synthetic panels speed up behavioral research but produce overconfident, sterile data. Learn why human-in-the-loop review still matters and how to build a workflow that routes uncertain outputs to people."
     },
     {
-      "title": "5 Self-Hosted AI Agents You Can Run on Free Tiers",
-      "link": "https://www.kdnuggets.com/5-self-hosted-ai-agents-you-can-run-on-free-tiers",
-      "pubDate": "Mon, 14 Dec 2026 13:00:00 +0000",
+      "title": "7 Statistical Concepts Data Scientists Still Get Wrong (And How to Fix Them)",
+      "link": "https://www.kdnuggets.com/7-statistical-concepts-data-scientists-still-get-wrong-and-how-to-fix-them",
+      "pubDate": "Wed, 16 Dec 2026 13:00:00 +0000",
       "author": "Shittu Olumide",
       "source": "KDnuggets",
-      "image": "https://www.kdnuggets.com/wp-content/uploads/KDN-Shittu-5-Self-Hosted-AI-Agents-You-Can-Run-on-Free-Tiers-scaled.png",
-      "description": "Compare five self-hosted AI agents, AnythingLLM, OpenClaw, n8n, Dify and OpenHands, with setup commands, free hosting options and a plain reality check on what free tiers and free models can actually handle.",
-      "content": "Compare five self-hosted AI agents, AnythingLLM, OpenClaw, n8n, Dify and OpenHands, with setup commands, free hosting options and a plain reality check on what free tiers and free models can actually handle."
+      "image": "https://www.kdnuggets.com/wp-content/uploads/KDN-Shittu-7-Statistical-Concepts-Data-Scientists-Still-Get-Wrong-And-How-to-Fix-Them.png",
+      "description": "Most statistical mistakes in data science aren't maths mistakes. The mistake is in what you think the number means, and the same seven misreadings show up again and again in notebooks, code reviews and slide decks",
+      "content": "Most statistical mistakes in data science aren't maths mistakes. The mistake is in what you think the number means, and the same seven misreadings show up again and again in notebooks, code reviews and slide decks"
     },
     {
       "title": "Survival stacking (turns right-censored data into a binary classification problem) with caretS3 classifiers vs Cox",
