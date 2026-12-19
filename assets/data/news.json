@@ -1,7 +1,17 @@
 {
   "status": "ok",
-  "lastUpdated": "2026-12-18T00:11:31.102Z",
+  "lastUpdated": "2026-12-19T00:10:22.185Z",
   "items": [
+    {
+      "title": "The Data Scientist Who Never Built a Model",
+      "link": "https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model",
+      "pubDate": "Fri, 18 Dec 2026 15:00:00 +0000",
+      "author": "Nate Rosidi",
+      "source": "KDnuggets",
+      "image": "https://www.kdnuggets.com/wp-content/uploads/Rosidi-Data-Scientist-Who-Never-Built-a-Model-1.png",
+      "description": "SQL, statistics, and clear metrics answer many business questions without machine learning.",
+      "content": "SQL, statistics, and clear metrics answer many business questions without machine learning."
+    },
     {
       "title": "Self-Optimizing Inference Engines: What They Are and Why They Matter for AI Agents",
       "link": "https://www.kdnuggets.com/self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents",
@@ -11,16 +21,6 @@
       "image": "https://www.kdnuggets.com/wp-content/uploads/kd-self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents-illustration-1200x600-feature.png",
       "description": "Learn how self-optimizing inference engines use agents to find bottlenecks, rewrite kernels and schedulers, and keep only verified gains, plus five projects to know and what you can do for your agent stack today.",
       "content": "Learn how self-optimizing inference engines use agents to find bottlenecks, rewrite kernels and schedulers, and keep only verified gains, plus five projects to know and what you can do for your agent stack today."
-    },
-    {
-      "title": "This 27B AI Coding Model Is Smaller Than 6GB",
-      "link": "https://www.kdnuggets.com/this-27b-ai-coding-model-is-smaller-than-6gb",
-      "pubDate": "Thu, 17 Dec 2026 13:00:00 +0000",
-      "author": "Abid Ali Awan",
-      "source": "KDnuggets",
-      "image": "https://www.kdnuggets.com/wp-content/uploads/awan_27b_ai_coding_model_smaller_6gb_3.png",
-      "description": "Learn how to run Ternary Bonsai 2.5 27B locally using llama.cpp, a powerful AI coding model compressed to under 6GB with ternary quantization.",
-      "content": "Learn how to run Ternary Bonsai 2.5 27B locally using llama.cpp, a powerful AI coding model compressed to under 6GB with ternary quantization."
     },
     {
       "title": "Survival stacking (turns right-censored data into a binary classification problem) with caretS3 classifiers vs Cox",
