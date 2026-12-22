@@ -1,7 +1,17 @@
 {
   "status": "ok",
-  "lastUpdated": "2026-12-21T00:11:19.620Z",
+  "lastUpdated": "2026-12-22T00:11:08.593Z",
   "items": [
+    {
+      "title": "AI and Quantum Computing Are Threatening Modern Encryption: Are We Ready?",
+      "link": "https://www.kdnuggets.com/ai-and-quantum-computing-are-threatening-modern-encryption-are-we-ready",
+      "pubDate": "Mon, 21 Dec 2026 15:00:00 +0000",
+      "author": "Abid Ali Awan",
+      "source": "KDnuggets",
+      "image": "https://www.kdnuggets.com/wp-content/uploads/awan_ai_quantum_computing_threatening_modern_encryption_ready_4.png",
+      "description": "Recent advances in AI and quantum computing are challenging modern encryption, from online banking to Bitcoin. Here's why the threat is real and why we need cryptographically agile systems that can evolve as new threats emerge.",
+      "content": "Recent advances in AI and quantum computing are challenging modern encryption, from online banking to Bitcoin. Here's why the threat is real and why we need cryptographically agile systems that can evolve as new threats emerge."
+    },
     {
       "title": "The Data Scientist Who Never Built a Model",
       "link": "https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model",
@@ -11,16 +21,6 @@
       "image": "https://www.kdnuggets.com/wp-content/uploads/Rosidi-Data-Scientist-Who-Never-Built-a-Model-1.png",
       "description": "SQL, statistics, and clear metrics answer many business questions without machine learning.",
       "content": "SQL, statistics, and clear metrics answer many business questions without machine learning."
-    },
-    {
-      "title": "Self-Optimizing Inference Engines: What They Are and Why They Matter for AI Agents",
-      "link": "https://www.kdnuggets.com/self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents",
-      "pubDate": "Thu, 17 Dec 2026 15:00:00 +0000",
-      "author": "Kanwal Mehreen",
-      "source": "KDnuggets",
-      "image": "https://www.kdnuggets.com/wp-content/uploads/kd-self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents-illustration-1200x600-feature.png",
-      "description": "Learn how self-optimizing inference engines use agents to find bottlenecks, rewrite kernels and schedulers, and keep only verified gains, plus five projects to know and what you can do for your agent stack today.",
-      "content": "Learn how self-optimizing inference engines use agents to find bottlenecks, rewrite kernels and schedulers, and keep only verified gains, plus five projects to know and what you can do for your agent stack today."
     },
     {
       "title": "Football Player Scouting Model in R: Complete Guide",
