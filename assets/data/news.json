@@ -1,26 +1,26 @@
 {
   "status": "ok",
-  "lastUpdated": "2026-12-23T00:10:47.496Z",
+  "lastUpdated": "2026-12-24T00:10:57.232Z",
   "items": [
     {
-      "title": "AI for Business Automation: How to Build and Run a Company With AI Agents, Tools, and Real Examples",
-      "link": "https://www.kdnuggets.com/abacus-ai-for-business-automation",
-      "pubDate": "Tue, 22 Dec 2026 18:25:40 +0000",
-      "author": "KDnuggets",
+      "title": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer",
+      "link": "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
+      "pubDate": "Wed, 23 Dec 2026 15:00:00 +0000",
+      "author": "Abid Ali Awan",
       "source": "KDnuggets",
-      "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-ai-for-business-automation-how-to-build-and-run-a-company-with-ai-agents-tools-and-real-examples-01.png",
-      "description": "Find out how artificial intelligence (AI) is changing the way business processes are handled and how entrepreneurs can use AI-based agents and automation to grow and run their businesses.",
-      "content": "Find out how artificial intelligence (AI) is changing the way business processes are handled and how entrepreneurs can use AI-based agents and automation to grow and run their businesses."
+      "image": "https://www.kdnuggets.com/wp-content/uploads/awan_team_behind_n8n_released_opensource_ai_agent_computer_1.png",
+      "description": "Discover Nod, an open-source personal AI assistant from the team behind n8n, and learn how to set it up with GLM-5.4, connect your applications, and automate everyday tasks.",
+      "content": "Discover Nod, an open-source personal AI assistant from the team behind n8n, and learn how to set it up with GLM-5.4, connect your applications, and automate everyday tasks."
     },
     {
-      "title": "Speeding Up I/O-Bound Python: From Sequential Loops to Production-Ready Asyncio",
-      "link": "https://www.kdnuggets.com/speeding-up-i-o-bound-python-from-sequential-loops-to-production-ready-asyncio",
-      "pubDate": "Tue, 22 Dec 2026 15:00:00 +0000",
-      "author": "Iván Palomares Carrascosa",
+      "title": "Top 6 Python Libraries for Structured LLM Outputs",
+      "link": "https://www.kdnuggets.com/top-6-python-libraries-for-structured-llm-outputs",
+      "pubDate": "Wed, 23 Dec 2026 13:00:00 +0000",
+      "author": "Bala Priya C",
       "source": "KDnuggets",
-      "image": "https://www.kdnuggets.com/wp-content/uploads/kd-photo-2-concurrency-io-bound-1200x600-1.png",
-      "description": "Build a batch URL checker in Python four ways: a sequential loop, threading, asyncio, and a production-level version with semaphores, timeouts, and queuing. Compare their speed and resilience for I/O-bound work.",
-      "content": "Build a batch URL checker in Python four ways: a sequential loop, threading, asyncio, and a production-level version with semaphores, timeouts, and queuing. Compare their speed and resilience for I/O-bound work."
+      "image": "https://www.kdnuggets.com/wp-content/uploads/kdn-bala-python-structured-llm-output-libraries.webp",
+      "description": "Compare six Python libraries that return typed objects from LLM responses using retries, constrained decoding, validators, and more.",
+      "content": "Compare six Python libraries that return typed objects from LLM responses using retries, constrained decoding, validators, and more."
     },
     {
       "title": "Statistical tools for detecting AI by @ellis2013nz",
