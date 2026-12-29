@@ -1,7 +1,17 @@
 {
   "status": "ok",
-  "lastUpdated": "2026-12-28T00:12:00.037Z",
+  "lastUpdated": "2026-12-29T00:11:57.697Z",
   "items": [
+    {
+      "title": "5 Open-Source Tools to Debug and Monitor AI Agents",
+      "link": "https://www.kdnuggets.com/5-open-source-tools-to-debug-and-monitor-ai-agents",
+      "pubDate": "Mon, 28 Dec 2026 13:00:00 +0000",
+      "author": "Shittu Olumide",
+      "source": "KDnuggets",
+      "image": "https://www.kdnuggets.com/wp-content/uploads/KDN-Shittu-5-Open-Source-AI-Monitoring-Tools.png",
+      "description": "Compare Langfuse, Opik, OpenLLMetry, MLflow Tracing and Laminar for tracing, evaluating and self-hosting AI agents, with the same example agent instrumented in each so you can pick the right one for your stack.",
+      "content": "Compare Langfuse, Opik, OpenLLMetry, MLflow Tracing and Laminar for tracing, evaluating and self-hosting AI agents, with the same example agent instrumented in each so you can pick the right one for your stack."
+    },
     {
       "title": "12 New Python Libraries You Need to Try in 2027",
       "link": "https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027",
@@ -11,16 +21,6 @@
       "image": "https://www.kdnuggets.com/wp-content/uploads/12-New-Python-Libraries-for-2027.png",
       "description": "Discover 12 new Python libraries to try in 2027 for data science, machine learning, AI development, web scraping, and automation.",
       "content": "Discover 12 new Python libraries to try in 2027 for data science, machine learning, AI development, web scraping, and automation."
-    },
-    {
-      "title": "5 Fun Projects to Build Over the Holiday Break (Claude Code + Local Models)",
-      "link": "https://www.kdnuggets.com/5-fun-projects-to-build-over-the-holiday-break-claude-code-local-models",
-      "pubDate": "Thu, 24 Dec 2026 13:00:00 +0000",
-      "author": "Kanwal Mehreen",
-      "source": "KDnuggets",
-      "image": "https://www.kdnuggets.com/wp-content/uploads/5-Fun-Projects-to-Build-Over-the-Holiday-Break-Claude-Code-Local-Models.png",
-      "description": "What can you build with Claude Code over the holidays? How about your own AI podcast generator, investment research team, or murder mystery game? Here are 5 fun projects to try during the break.",
-      "content": "What can you build with Claude Code over the holidays? How about your own AI podcast generator, investment research team, or murder mystery game? Here are 5 fun projects to try during the break."
     },
     {
       "title": "Maximum likelihood for any Machine Learning model, with hyperparameters as the parameters: a suggestion for a generalization of GLMs, Pt.2",
